@@ -6,7 +6,7 @@
 Summary:	DSO module for the apache web server
 Name:		apache-%{mod_name}
 Version:	0.10
-Release:	22
+Release:	23
 Group:		System/Servers
 License:	GPL
 URL:		https://fabienne.tc2.utelisys.net/~skinkie/mod_vhost_mysql2/
